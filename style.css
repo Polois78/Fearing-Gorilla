@@ -1,0 +1,106 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&display=swap');
+
+:root {
+    --primary-color: #1e00ff;
+    --secondary-color: #ff0000;
+    --background-color: #d8d8d8;
+    --text-color: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: 'Nabla', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+nav {
+    margin: 1em auto 3em auto;
+    width: min(100%, 1000px);
+}   
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 3em;
+}
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1.2em;
+    font-weight: bold;
+}
+nav a:hover {
+    color: var(--primary-color);
+}
+header, section {
+   margin: 2em auto;
+    width: min(100%, 1000px);
+    background-color: #c1c1c1;
+    padding: min(2em, 15%);
+    border-radius: 1em;
+}
+.flex-container {
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    flex-wrap: wrap;
+    gap: 3em;
+}
+header img {
+   max-width: 100%;
+    height: auto;
+    border-radius: 1em;
+    object-fit: cover;
+    object-position: bottom;
+}
+.text-container {
+    flex: 0 1 34em;
+}
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5em;
+}
+
+text-container p {
+    margin: 0.75em 0 1em 0;
+    font-size: 1.2rem;
+    
+}   
+.cta-button {
+    display: inline-block;
+    padding: 0.75em 1.5em;
+    background-color: var(--primary-color);
+    color: #000000;
+    text-decoration: none;
+    border-radius: 0.5em;
+    font-weight: bold;
+}   
+section {
+    padding: 2em min (2em, 30%);
+    background-color: #c1c1c1;
+    text-align: Center
+    ;
+}
+h2 {
+    margin-top: 1rem;
+    font-size: 1.25rem;
+    
+    
+}
+section p {
+    margin-top: 1em;
+    font-size: 1.25 rem;
+}
+header img {
+   max-width: 100%;
+    height: auto;
+    border-radius: 1em;
+    object-fit: cover;
+    object-position: bottom;
+}
